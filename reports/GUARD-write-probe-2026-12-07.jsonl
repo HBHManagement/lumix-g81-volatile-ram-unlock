@@ -1,0 +1,4 @@
+{"aktion": "stageB-pre", "addr": "0x1f74dac", "vor": "0x0", "noop": true, "utc": "2026-12-07T09:58:02.818307+00:00"}
+{"aktion": "stageB-post", "addr": "0x1f74dac", "nach": "0x0", "erwartet": "0x0", "ok": true, "utc": "2026-12-07T09:58:02.929931+00:00"}
+{"aktion": "stageB-pre", "addr": "0x1f74dac", "vor": "0x0", "noop": false, "utc": "2026-12-07T09:58:07.504575+00:00"}
+{"aktion": "stageB-post", "addr": "0x1f74dac", "nach": "0x1", "erwartet": "0x1", "ok": true, "utc": "2026-12-07T09:58:07.616058+00:00"}

@@ -1,0 +1,21 @@
+# Never commit firmware, dumps, snapshots, guard logs, or keys
+.DS_Store
+*.bin
+*.zip
+*.upd
+*.fw
+dumps/
+firmware/
+*.hex
+G81_FW_KEY
+.env
+GUARD-*.jsonl
+g81-*.json
+pre-*.json
+stageA.json
+__pycache__/
+*.pyc
+
+# Keep the two intentionally published reference files
+!reports/GUARD-write-probe-2026-12-07.jsonl
+!reports/g81-vollsnap-plan-min.json
